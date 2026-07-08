@@ -1,0 +1,34 @@
+# Environment
+.env
+token.json
+credentials.json
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs
+logs/*.log
+
+# Screenshots
+screenshots/*.png
+
+# Data output (keep folder, ignore generated files)
+data/output/*.csv
+!data/recruiters.csv
+
+# Playwright
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
